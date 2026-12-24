@@ -1,0 +1,12 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "sniproam.session",
+  "version": "0.1.0",
+  "title": "SnipRoam",
+  "description": "Run a one-off question against recent agent messages and tool steps in a Pi Roam conversation.",
+  "requires": [
+    "pi.transcript",
+    "pi.providers",
+    "pi.harness"
+  ]
+}

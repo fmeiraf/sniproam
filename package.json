@@ -1,0 +1,19 @@
+{
+  "name": "sniproam",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.10.0"
+  },
+  "exports": {
+    "./contract": "./contract.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "test:smoke": "node --import @earendil-works/pi-roam/v1/testing/register --test test/smoke.ts"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-roam": "1.10.0"
+  }
+}
